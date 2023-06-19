@@ -77,9 +77,7 @@ GitHub issues is a great tool for tracking bugs, tasks, and feature requests. Wh
 - Enable team members to collaborate and provide solutions.
 - Allow us to track the problem's status.
 
-Remember to provide as much detail as possible when creating an issue to help the team understand the problem better.
-
-
+Remember to provide as much detail as possible when creating an issue to help the team understand the problem better. [This is where all the GitHub issues are](https://github.com/Shreya-R-Dixit-Memorial-Foundation/EyeDaV2/issues)
 
 ---
 
