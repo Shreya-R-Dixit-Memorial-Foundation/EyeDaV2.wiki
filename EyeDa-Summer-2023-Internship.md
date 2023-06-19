@@ -45,8 +45,9 @@ Also, feel free to **text me at 612-206-7768** or call if it's urgent. I will al
 ### **Tasks:**
 - **Brainstorming:** Populate our [**Brainstorming Notion Page**](https://yashd.notion.site/Brainstorming-For-EyeDa-V1-d8b6ca780523480395cdd951368b81bd?pvs=4). Each intern is expected to contribute at least **two ideas** by the end of the first week.
 
-### **Team Meeting:**
-- Discuss all ideas and start conducting background research. **Week 2** will be dedicated to **literature review**.
+### **Team Meetings:**
+- **Meeting 1** : Introductions and Onboarding and start background resarch
+- **Meeting 2**: Discuss all ideas and start conducting background research. **Week 2** will be dedicated to **literature review**.
 
 ---
 
@@ -60,7 +61,7 @@ Also, feel free to **text me at 612-206-7768** or call if it's urgent. I will al
 - **Literature Review:** Review pertinent literature on the brainstormed ideas. Start by reading about the current state of the art and identify problems and improvement areas. [SciHub](https://sci-hub.st/) is a good resource for accessing research papers. Each idea should be backed by at least **three sources**. Each intern should contribute by adding at least **three sources**.
 
 ### **Team Meeting:**
-- Evaluate the pros and cons for each idea and select the most promising one for further development. This meeting may be longer due to the intensive discussions.
+- **Meetings 3 and 4**: Evaluate the pros and cons for each idea and select the most promising one for further development. This meeting may be longer due to the intensive discussions.
 
 ---
 
