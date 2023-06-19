@@ -79,6 +79,9 @@ GitHub issues is a great tool for tracking bugs, tasks, and feature requests. Wh
 
 Remember to provide as much detail as possible when creating an issue to help the team understand the problem better. [This is where all the GitHub issues are](https://github.com/Shreya-R-Dixit-Memorial-Foundation/EyeDaV2/issues)
 
+[Watch this video to get yourself familiar with GitHub issues](https://www.youtube.com/watch?v=TKJ4RdhyB5Y&pp=ygUNZ2l0aHViIGlzc3Vlcw%3D%3D)
+
+
 ---
 
 ## **Project Management with Kanban Boards**
