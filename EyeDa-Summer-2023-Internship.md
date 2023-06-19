@@ -13,7 +13,7 @@ Welcome to the EyeDa Summer Internship Plan 2023! This guide is your go-to resou
 ## Week 1: **Onboarding & Brainstorming**
 
 ### **Setup**
-- Create your custom **Shreya Dixit domain email**.
+- Access your **Shreya Dixit domain email** ask for help if you need it.
 - Get set up on [**GitHub**](https://github.com/) and watch [this tutorial](https://youtu.be/8Dd7KRpKeaE).
 - Get familiar with our [**Notion page**](https://www.notion.so/yashd/EyeDa-533be69750e748bfac9875669e8540b2?p=d8b6ca780523480395cdd951368b81bd&pm=).
 
