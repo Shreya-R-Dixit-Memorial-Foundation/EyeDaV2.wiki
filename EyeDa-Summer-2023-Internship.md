@@ -10,6 +10,31 @@ Welcome to the EyeDa Summer Internship Plan 2023! This guide is your go-to resou
 
 ---
 
+
+## The Structure of the Internship 
+
+The internship has a simple yet profound structure: Find a Problem (Brainstorming) - Discuss Solutions - Build and Communicate.
+
+Here's how we will proceed:
+
+- **Week 1:** Introduction and brainstorming.
+- **Week 2:** Literature review.
+- **Week 3-6:** Based on your performance, we will update the schedule week by week.
+
+This experience is meant to be fulfilling for you, and we encourage you to go above and beyond the tasks. By the end of the internship, we aim to design a novel product with utility towards reducing distracted driving. Think of this internship as a mini project that should be fulfilling and joyful for all.
+
+---
+
+## Communication and Collaboration
+
+Interns are encouraged to join the “**Internship**” voice channel when working. This way, peers can join in and collaborate. 
+
+We will have mandatory team meetings on **Tuesdays and Fridays at 8:00 PM CST**. If this schedule does not work for you, bring it up at the first team meeting and we will come up with a time that works for all of us. 
+
+Also, feel free to **text me at 612-206-7768** or call if it's urgent. I will also be available on Discord every day from 8:00 CST onwards.
+
+---
+
 ## Week 1: **Onboarding & Brainstorming**
 
 ### **Setup**
@@ -39,12 +64,6 @@ Welcome to the EyeDa Summer Internship Plan 2023! This guide is your go-to resou
 
 ---
 
-## Communication and Collaboration
-
-Interns are encouraged to join the “**Internship**” voice channel when working. This way, peers can join in and collaborate. Mandatory team meetings are scheduled for Tuesdays and Fridays at 8:00. If this schedule isn't convenient, we can discuss it during the first team meeting.
-
----
-
 ## Using GitHub Issues
 
 <p align="center">
@@ -59,11 +78,7 @@ GitHub issues is a great tool for tracking bugs, tasks, and feature requests. Wh
 
 Remember to provide as much detail as possible when creating an issue to help the team understand the problem better.
 
----
 
-## Contact
-
-For any issues or queries, feel free to **text me at 612-206-7768** or call if it's urgent. I will also be available on Discord every day from 8:00 CST onwards.
 
 ---
 
