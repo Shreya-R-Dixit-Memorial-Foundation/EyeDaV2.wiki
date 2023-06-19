@@ -71,11 +71,6 @@ For any issues or queries, feel free to **text me at 612-206-7768** or call if i
 
 We'll be using **Kanban Boards** for project management during this internship. Kanban boards are visualization tools that enable you to optimize the flow of your work. Columns on the board represent stages of a workflow.
 
-Here's how we'll use them:
-
-- **To Do:** Tasks that need to be done.
-- **In Progress:** Tasks that someone is currently working on.
-- **Done:** Tasks that have been completed.
 
 You can view and interact with our Kanban boards [here](https://github.com/Shreya-R-Dixit-Memorial-Foundation/EyeDaV2/wiki/KanBan-Boards).
 
