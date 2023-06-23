@@ -31,7 +31,7 @@ Interns are encouraged to join the “**Internship**” voice channel when worki
 
 We will have mandatory team meetings on **Tuesdays and Fridays at 8:00 PM CST**. If this schedule does not work for you, bring it up at the first team meeting and we will come up with a time that works for all of us. 
 
-Also, feel free to **text Yash at 612-206-7768 or Abhi at 952-465-7422** or call if it's urgent. I will also be available on Discord every day from 8:00 CST onwards.
+Also, feel free to **text Yash at 612-206-7768 or Abhi at 952-465-7422** or call if it's urgent. We will also be available on Discord every day from 8:00 CST onwards. The time may change, discord announcements is the best place to find any updates on that. 
 
 ---
 
