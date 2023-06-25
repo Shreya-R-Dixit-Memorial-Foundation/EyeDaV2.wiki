@@ -51,17 +51,43 @@ Also, feel free to **text Yash at 612-206-7768 or Abhi at 952-465-7422** or call
 
 ---
 
-## Week 2: **Literature Review - Under Development (Things may change, the full plan should be ready by Saturday Noon)**
+## Week 2: Ideation & Literature Review
 
 <p align="center">
   <img src="https://lumivero.com/wp-content/uploads/2023/01/iStock-1218399595-1.jpg" alt="Literature Review" style="width: 150px; border: solid 1px #000;" />
 </p>
 
-### **Tasks:**
-- **Literature Review:** Review pertinent literature on the brainstormed ideas. Start by reading about the current state of the art and identify problems and improvement areas. [SciHub](https://sci-hub.st/) is a good resource for accessing research papers. Each idea should be backed by at least **three sources**. Each intern should contribute by adding at least **three sources**.
+### Tasks for Meeting 1: Presentation of Ideas and Literature Review
 
-### **Team Meeting:**
-- **Meetings 3 and 4**: Evaluate the pros and cons for each idea and select the most promising one for further development. This meeting may be longer due to the intensive discussions.
+The first meeting of the second week will be a session dedicated to presentations and discussions of the ideas generated during the brainstorming phase in Week 1. Each intern is expected to come prepared with a PowerPoint presentation elaborating on their two (or more) ideas.
+
+NOTE: Since we are presenting in this meeting we will switch away from discord calls to teams or zoom so that we can better record all the presentations. 
+
+![Brainstorming](https://yashd.notion.site/Brainstorming-1f21151aad6148ec9df6f45d61dbf34c?pvs=4)
+
+#### PowerPoint Presentations
+
+The PowerPoint slides should be well-organized, detailed, and filled with resources. They should clearly explain the idea, its feasibility, potential impact, and existing solutions (if any). 
+
+#### Literature Review 
+
+In addition to presenting the ideas, each intern is expected to report on the literature review they have conducted. This involves finding and summarizing at least 3 relevant sources which could be existing research papers, articles, patents, or any other reliable source of information related to the idea.
+
+### Source Summary
+
+For each source, a summary should be written and included in the presentation. If the source is a tool or a technology that can be used in the implementation of the idea, discuss its functionality, applicability, advantages, and potential limitations. If it is existing work in the field, discuss its relevance, similarities with your idea, and how it can be improved or built upon.
+
+Before the start of Meeting 1, at 7:59 PM CST, each intern should have their PowerPoint presentation ready and uploaded on OneDrive, and at least three comprehensive source summaries on Notion.
+
+
+### Meeting 2: Selection of Final Idea & Task Delegation
+
+The second meeting of Week 2 will be dedicated to selecting the final idea that we'll work on for the rest of the internship. This decision will be made after thorough consideration and discussion of all proposed ideas.
+
+![Discussion](https://insider.fiu.edu/wp-content/uploads/2019/07/discussions.jpg)
+
+Once the idea is chosen, the next step will be task delegation. Each team member will be assigned specific roles and responsibilities that align with their skills and interests. This step is crucial to ensure a smooth workflow and successful execution of the project in the upcoming weeks.
+
 
 ---
 
