@@ -67,11 +67,11 @@ The first meeting of the second week will be a session dedicated to presentation
 
 #### PowerPoint Presentations
 
-The PowerPoint slides should be well-organized, detailed, and filled with resources. They should clearly explain the idea, its feasibility, potential impact, and existing solutions (if any).
+The PowerPoint slides should be well-organized, detailed, and filled with resources. They should clearly explain the idea, its feasibility, potential impact, and existing solutions (if any). You will present these slides during the team meeting. **Your presentations should be around 10 minutes and should cover all your ideas. **
 
 #### Literature Review 
 
-In addition to presenting the ideas, each intern is expected to report on the literature review they have conducted. This involves finding and summarizing at least 3 relevant sources which could be existing research papers, articles, patents, or any other reliable source of information related to the idea.
+In addition to presenting the ideas, each intern is expected to report on the literature review they have conducted. This involves finding and summarizing **at least 3 relevant sources** which could be existing research papers, articles, patents, or any other reliable source of information related to the idea.
 
 #### Sources and Source Summary
 
@@ -79,11 +79,11 @@ Sources can either be helpful tools or the latest/ developing work in the field.
 
 For each source, a summary should be written and included in the presentation. If the source is a tool or a technology that can be used in the implementation of the idea, discuss its functionality, applicability, advantages, and potential limitations. If it is existing work in the field, discuss its relevance, similarities with your idea, and how it can be improved or built upon.
 
-Before the start of Meeting 1, at 7:59 PM CST, each intern should have their PowerPoint presentation ready and uploaded on OneDrive, and at least three comprehensive source summaries on Notion.
+**Before the start of Meeting 1, at 7:59 PM CST, each intern should have their PowerPoint presentation ready, and at least three comprehensive source summaries on Notion.**
 
 ### Tasks for Meeting 2: Idea Evaluation
 
-Prior to our second meeting, every team member is expected to thoroughly evaluate at least three of the ideas presented during Meeting 1. It's important that at least two of these should not be your own. 
+Prior to our second meeting, every team member is expected to thoroughly evaluate **at least three of the ideas** presented during Meeting 1. It's important that **at least two of these should not be your own.** 
 
 Write down your personal thoughts on each idea including pros and cons, potential challenges, its viability considering our team's skill level, and the real scope of the problem being solved. 
 
