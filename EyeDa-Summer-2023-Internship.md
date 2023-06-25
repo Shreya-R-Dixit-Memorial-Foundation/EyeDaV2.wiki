@@ -51,7 +51,7 @@ Also, feel free to **text Yash at 612-206-7768 or Abhi at 952-465-7422** or call
 
 ---
 
-## Week 2: Ideation & Literature Review
+## Week 2: Literature Review
 
 <p align="center">
   <img src="https://lumivero.com/wp-content/uploads/2023/01/iStock-1218399595-1.jpg" alt="Literature Review" style="width: 150px; border: solid 1px #000;" />
