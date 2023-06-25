@@ -63,7 +63,7 @@ The first meeting of the second week will be a session dedicated to presentation
 
 NOTE: Since we are presenting in this meeting we will switch away from discord calls to teams or zoom so that we can better record all the presentations. 
 
-![Brainstorming](https://yashd.notion.site/Brainstorming-1f21151aad6148ec9df6f45d61dbf34c?pvs=4)
+[You can look at the brainstorming page here](https://yashd.notion.site/Brainstorming-1f21151aad6148ec9df6f45d61dbf34c?pvs=4)
 
 #### PowerPoint Presentations
 
