@@ -73,7 +73,9 @@ The PowerPoint slides should be well-organized, detailed, and filled with resour
 
 In addition to presenting the ideas, each intern is expected to report on the literature review they have conducted. This involves finding and summarizing at least 3 relevant sources which could be existing research papers, articles, patents, or any other reliable source of information related to the idea.
 
-### Source Summary
+### Sources and Source Summary
+
+Sources can either be helpful tools or the latest/ developing work in the field. If it is a tool, talk about how the tool is essential/useful for the product. See example slides for more detail. Source summary is a summary of what the source is, for the tool talk about how we can use the tool. Pros and Cons etc. For others work, talk about the similarities and how we can build off of them. 
 
 For each source, a summary should be written and included in the presentation. If the source is a tool or a technology that can be used in the implementation of the idea, discuss its functionality, applicability, advantages, and potential limitations. If it is existing work in the field, discuss its relevance, similarities with your idea, and how it can be improved or built upon.
 
