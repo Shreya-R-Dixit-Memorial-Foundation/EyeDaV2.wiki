@@ -69,9 +69,13 @@ The first meeting of the second week will be a session dedicated to presentation
 
 The PowerPoint slides should be well-organized, detailed, and filled with resources. They should clearly explain the idea, its feasibility, potential impact, and existing solutions (if any). You will present these slides during the team meeting. **Your presentations should be around 10 minutes and should cover all your ideas. **
 
+[You can look at an example PowerPoint presentation on our notion page here:](https://yashd.notion.site/Guide-Lines-for-Presentations-and-Feedback-3f3292e1213d4e0ab9128a5ca800be32?pvs=4)
+
 #### Literature Review 
 
 In addition to presenting the ideas, each intern is expected to report on the literature review they have conducted. This involves finding and summarizing **at least 3 relevant sources** which could be existing research papers, articles, patents, or any other reliable source of information related to the idea.
+
+[You can look at an example of sources documentation on our notion page here](https://yashd.notion.site/Literature-Review-89c7d9f83af34867a5bf320b3725afbf?pvs=4)
 
 #### Sources and Source Summary
 
