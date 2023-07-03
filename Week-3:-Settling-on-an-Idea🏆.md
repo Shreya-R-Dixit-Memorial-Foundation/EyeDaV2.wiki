@@ -6,25 +6,35 @@ In our final meeting of Week 2, the team embarked on an exciting new journey: de
 
 The app will not only make safe driving more engaging and rewarding, but it will also serve as a hub to connect all the EyeDa devices, enhancing the overall platform experience. We have a vision to transform road safety and we're excited to get started on this.
 
-<img src="https://www.apple.com/newsroom/images/product/apps/standard/Apple-App-Store-Awards-2022-Trophy_inline.jpg.slideshow-large_2x.jpg" alt="App" width="900"/>
+<p align="center">
+  <a href="https://www.apple.com/newsroom/images/product/apps/standard/Apple-App-Store-Awards-2022-Trophy_inline.jpg.slideshow-large_2x.jpg">
+    <img src="https://www.apple.com/newsroom/images/product/apps/standard/Apple-App-Store-Awards-2022-Trophy_inline.jpg.slideshow-large_2x.jpg" alt="App" width="450"/>
+  </a>
+</p>
 
 ***
 
 ## Week 3: Journey into App Development
 
-This week we dive into app development! We have only one meeting this week, on Friday. Our task is to learn how to use Swift and create a basic app. Everyone is encouraged to sign up for a [Github Copilot student account](https://education.github.com/pack) and use tools like [ChatGPT](https://chat.openai.com/) to assist with coding.
+This week we dive into app development! We have only one meeting this week, on Friday, due to the 4th of July holiday. Our task is to learn how to use Swift and create a basic app. Everyone is encouraged to sign up for a [Github Copilot student account](https://education.github.com/pack) and use tools like [ChatGPT](https://chat.openai.com/) to assist with coding.
 
 We will be using [Xcode](https://developer.apple.com/xcode/), a comprehensive development environment for Apple devices. Here are a couple of tutorials to get you started with Xcode:
 
+BTW : Images are clickable below 😃 , I know Innovation!
 
-<img src="https://softteco.com/media/June2022/xcode-big1.png" alt="Xcode" width="900"/>
-
+<p align="center">
+  <a href="https://youtu.be/nqTcAzPS3oc">
+    <img src="https://softteco.com/media/June2022/xcode-big1.png" alt="Xcode" width="450"/>
+  </a>
+</p>
 
 - [Xcode Tutorial](https://youtu.be/nqTcAzPS3oc)
 
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Swift_logo.svg/800px-Swift_logo.svg.png" alt="Swift" width="900"/>
-
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=yuo50-TiKgo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Swift_logo.svg/800px-Swift_logo.svg.png" alt="Swift" width="450"/>
+  </a>
+</p>
 
 - [First App in Swift](https://www.youtube.com/watch?v=yuo50-TiKgo)
 
@@ -52,5 +62,4 @@ Our content writer will be conducting interviews with everyone in the internship
 
 ## Calendar
 
-Please keep track of all important dates and deadlines using [this calendar](https://calendar.google.com/calendar/embed?src=nbu5p4594b9s42f1u6r7bqhv7c%40group.calendar.google.com&ctz=America%2FChicago) below.
-
+Please keep track of all important dates and deadlines using [this calendar](https://calendar.google.com/calendar/embed?src=nbu5p4594b9s42f1u6r7bqhv7c%40group.calendar.google.com&ctz=America%2FChicago).
