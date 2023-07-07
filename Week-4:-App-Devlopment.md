@@ -50,10 +50,35 @@ As the name suggests, this team will work on creating a navigation system - like
 
 | Week   | Task   |
 | ------ | ------ |
-| 1      | Learn from existing systems. Draft the initial design for the safe navigation system. Attend the meeting with Harvard and Cornell graduates. |
+| 1      | Learn from existing systems ([WALTER](https://www.youtube.com/watch?v=UJqtRla8ss4)). Draft the initial design for the safe navigation system. Attend the meeting with Harvard and Cornell graduates. |
 | 2      | Finalize the design and begin the development process. Set up the basic layout of the navigation system. |
 | 3      | Integrate the navigation system into the app and begin testing. Implement route suggestion logic based on safety data. Prepare a demo for the team. |
 | 4      | Finalize the testing phase. Incorporate any necessary changes. Submit final report on the feature, with detailed documentation on the development process, challenges faced, and how they were addressed. |
+
+## Teams and Required Skills
+
+Preliminarily, here are the teams for each space:
+
+The Safe Maps Team: Amar and Arjun. Skills: coding, API, potential backend work.
+
+
+The Health Kit Team: Pranika and Ronia. Skills: moderate coding, no heavy backend work expected.
+
+
+The Challenges Team: Aimen and Nikhil. Skills: little coding, lots of creativity.
+
+
+We will discuss this more in today's meeting, and you can swap teams if desired.
+
+
+## Raksha Walk
+
+Prepare for the Raksha Walk, our flagship event! We will make an elegant poster and a captivating 12-minute video to showcase our progress, the app we've created, the skills we've learned, and our journey with data collection and IMU. Please get your friends, your parents, your friends' friends to sign up for the Raksha walk.
+
+
+## GitHub Learning
+
+On the 7th of July meeting, Abhi will stay on and provide guidance on how to set up and use GitHub. Make sure you know how to use it by the end of the session.
 
 
 ## GitHub Collaboration
