@@ -28,34 +28,33 @@ As the name suggests, this team will work on creating a navigation system - like
 
 ## Four-Week Plan for Each Space
 
-We understand that planning is crucial for the successful execution of our app development. Here is a detailed 4-week plan for each space:
-
 ### The Challenge Space
 
 | Week   | Task   |
 | ------ | ------ |
-| 1      | Brainstorm and finalize the list of challenges. Discuss the point system. |
-| 2      | Begin development for challenge integration. |
-| 3      | Integrate challenges into the app and begin testing. Prepare a demo for the team. |
-| 4      | Test, refine and finalize the feature for launch. Submit final report. |
+| 1      | Brainstorm the list of challenges. Determine the complexity, fun factor, and safety implications for each. Discuss the point system and how points will be awarded based on performance in each challenge. |
+| 2      | Develop a user-friendly interface for users to engage with the challenges. Implement the logic for challenge progress tracking and points distribution. |
+| 3      | Integrate challenges into the app and perform initial testing. Refine user interface based on feedback. Prepare a demo for the team to showcase the progress. |
+| 4      | Finalize the testing phase. Incorporate any necessary changes. Submit final report on the feature, with detailed documentation on the development process, challenges faced, and how they were addressed. |
 
 ### The Health and Safety Scoring Space
 
 | Week   | Task   |
 | ------ | ------ |
-| 1      | Define the parameters for the scoring system, leveraging HealthKit API. |
-| 2      | Begin development for the scoring system. |
-| 3      | Integrate the scoring system into the app and begin testing. Prepare a demo for the team. |
-| 4      | Test, refine and finalize the feature for launch. Submit final report. |
+| 1      | Define the parameters for the scoring system. Understand the HealthKit API and decide what data can be extracted and how it can influence the scoring. Start developing the logic for scoring based on these parameters. |
+| 2      | Develop a user-friendly interface for displaying the score and related statistics to the user. Implement the logic for score calculation and updating. |
+| 3      | Integrate the scoring system into the app and begin testing. Refine scoring logic and user interface based on feedback. Prepare a demo for the team. |
+| 4      | Finalize the testing phase. Incorporate any necessary changes. Submit final report on the feature, with detailed documentation on the development process, challenges faced, and how they were addressed. |
 
 ### The Safe Maps Space
 
 | Week   | Task   |
 | ------ | ------ |
-| 1      | Learn from existing systems and begin development of a basic design. |
-| 2      | Finalize the design and begin development for the navigation system. |
-| 3      | Integrate the navigation system into the app and begin testing. Prepare a demo for the team. |
-| 4      | Test, refine and finalize the feature for launch. Submit final report. |
+| 1      | Learn from existing systems. Draft the initial design for the safe navigation system. Attend the meeting with Harvard and Cornell graduates. |
+| 2      | Finalize the design and begin the development process. Set up the basic layout of the navigation system. |
+| 3      | Integrate the navigation system into the app and begin testing. Implement route suggestion logic based on safety data. Prepare a demo for the team. |
+| 4      | Finalize the testing phase. Incorporate any necessary changes. Submit final report on the feature, with detailed documentation on the development process, challenges faced, and how they were addressed. |
+
 
 ## GitHub Collaboration
 
