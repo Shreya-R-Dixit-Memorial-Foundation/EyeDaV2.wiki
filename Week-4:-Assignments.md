@@ -19,8 +19,6 @@ Familiarize yourself with the data and start brainstorming on how you can levera
 
 Once you have the dataset, "play" with it. And by "play", we mean analyze and visualize it. Create a Python program that visualizes the dataset on a map. Experiment with features such as distinguishing between winter and summer data, and classifying data by years. This is doable within a week by two people, especially with all the help you'll get.
 
-Your main submission by Tuesday, before the next meeting, will be the Python code pushed on the Shreya Dixit Github.
-
 ---
 
 # Week 4 Assignments for the Challenge and Point Spaces Teams
