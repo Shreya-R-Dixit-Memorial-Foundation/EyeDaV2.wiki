@@ -20,7 +20,8 @@ By Begin - We want you to have a semi functioning scoring system ready by end of
 
 ### Safe Maps Space Team:
 
-1. **Data Visualization**: Create an interface that can present the accident data on maps. Highlight regions with high and low accident rates and assign a safety score to the roads. Familiarize yourself with ArcGIS documentation and be ready to integrate the dataset once it's available.
+1. **Exploratory Data Analysis(EDA)**: First visualize the longitudes and latitudes on a map of Minnesota. The mn-2021-acc.txt contains longitude and latitude data for every accident. Create clusters on the data. For the clustering, it's up to you on the algorithm but I recommend a simple [K-Means Cluster](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html) to see how accidents are focused in certain areas. Visualize those clusters. Next perform extensive EDA on all the data sets. Try to find trends with demographics such as Gender, Age, Car Type, etc. Go crazy on this part and get your hands messy.
+2. **App Integration**: Create an interface that can present the accident data on maps. Highlight regions with high and low accident rates and assign a safety score to the roads. Familiarize yourself with ArcGIS documentation and be ready to integrate the dataset once it's available.
 
 ## AI Lectures
 
