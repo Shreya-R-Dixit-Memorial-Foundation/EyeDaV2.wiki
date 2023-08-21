@@ -1,6 +1,6 @@
 # Imagining how we will achieve success 
 
- 
+# We will stay straight to the point from now on :D
 
 ## Bees, and Behives: A  Metaphor 
 
